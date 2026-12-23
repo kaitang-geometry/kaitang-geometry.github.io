@@ -90,7 +90,7 @@ h3{font:600 1.3rem/1.38 var(--serif);text-wrap:pretty}
 .pub-links{gap:1rem;color:var(--accent);font-size:.91rem;font-weight:500}
 .pub-links a{line-height:2}
 .paper:last-child,.topic:last-child,.talk:last-child{padding-bottom:0}
-.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.3rem 3.5rem}
 .topic svg{width:90px;height:66px;display:block;margin:0 0 1.35rem;color:var(--accent)}
 .topic p{margin:.76rem 0 0;font-size:1rem}
 .essay{padding:1.8rem 2rem;background:#eff7f7;border-left:3px solid #188b8c;margin-bottom:2.1rem}
@@ -219,6 +219,59 @@ html[lang=en] .chapter-list p{margin-left:2.05rem}
 .interests{font-size:1rem;line-height:1.86;margin:0 0 1.25rem;max-width:28em}
 html[lang=en] .interests{line-height:1.67;max-width:29em}
 @media(max-width:820px){.interests,html[lang=en] .interests{max-width:40em;margin:0 0 .8rem}}
+
+/* Invited talks */
+.invited-list{min-width:0}
+.invited-entry{display:grid;grid-template-columns:8rem 1fr;gap:1rem;align-items:baseline;border-bottom:1px solid var(--line);padding:1.3rem 0}
+.invited-entry:first-child{padding-top:0}
+.invited-entry:last-child{padding-bottom:0;border:0}
+.event-date{color:var(--accent);font:1.06rem/1.5 var(--serif);font-variant-numeric:tabular-nums;white-space:nowrap}
+.invited-entry h3{font:500 1.27rem/1.4 var(--serif);text-wrap:pretty}
+.invited-entry h3 .zh{font-weight:600;font-size:1.17rem}
+.invited-entry p{font-size:.95rem;margin-top:.38rem;line-height:1.8}
+.event-refs{display:inline-flex;align-items:baseline;gap:.95rem;vertical-align:baseline;padding-left:.95rem}
+.event-refs a{font-size:.9rem;line-height:1.5;color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#86b8ba;white-space:nowrap}
+.event-refs a:hover{text-decoration-color:currentColor}
+@media(min-width:821px) and (max-width:1080px){
+ .links{gap:clamp(.95rem,1.9vw,1.35rem)}.bar{gap:1.45rem}.lang{padding-left:1.05rem}
+ .links a{font-size:.925rem}.brand{gap:7px;font-size:1.34rem}.sigil{width:39px}
+ .invited-entry{grid-template-columns:7.5rem 1fr;gap:.7rem}
+}
+@media(max-width:660px){
+ .invited-entry{display:block;padding-block:1.15rem}
+ .event-date{font-size:1rem;margin-bottom:.4rem}
+ .invited-entry h3{font-size:1.21rem}
+ .event-refs{display:flex;padding:0;margin-top:.45rem;gap:1.2rem}
+ .event-refs a{line-height:1.9}
+}
+@media(max-width:560px){
+ html[lang=en] .links a{font-size:clamp(.8125rem,3.65vw,.90rem)}
+ html[lang=en] .links{gap:.2rem}
+}
+@media(max-width:365px){
+ html[lang=en] .links{gap:.1rem}
+ html[lang=en] .links a{font-size:.8125rem;letter-spacing:-.02em}
+}
+@media print{.invited-entry{break-inside:avoid}}
+.prose-title{color:var(--accent);font-family:var(--serif);font-weight:600;white-space:nowrap;text-decoration:underline;text-decoration-color:#90bdbb;text-underline-offset:.25em}
+.prose-title:hover{text-decoration-color:currentColor}
+#writing [lang="zh-CN"],.prose [lang="zh-CN"]{white-space:nowrap}
+.read-essay{display:inline-flex;align-items:center;gap:.3em;color:var(--accent);font-size:.96rem;text-decoration:underline;text-decoration-color:#91bdbd;text-underline-offset:4px;padding-block:.45rem}
+.read-essay:hover{text-decoration-color:currentColor}
+.read-essay svg{width:.95em;height:.95em}
+.prose{display:grid;grid-template-columns:8rem 1fr;gap:1rem;align-items:baseline}
+.prose h3{font-size:1.4rem}
+.prose h3 a:hover,.prose h3 a:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.prose h3 [lang="zh-CN"]{margin-left:-.48em}
+.prose p{margin-top:.46rem;font-size:1rem}
+.prose .gloss{display:inline-block;font:italic 1.16rem/1.45 var(--serif);color:var(--soft);padding-left:.4rem}
+.links a{white-space:nowrap}
+@media(min-width:1081px) and (max-width:1240px){.links{gap:2.05vw}.bar{gap:1.65rem}}
+@media(min-width:821px) and (max-width:990px){.links{gap:1.45vw}.links .wide{display:none}.bar{gap:1.1rem}}
+@media(max-width:660px){.prose{display:block}.prose .event-date,.prose .gloss{display:block;padding-left:0}.prose .gloss{margin-top:.24rem}}
+@media(max-width:400px){html[lang=en] .links a[href="#about"]{display:none}}
+@media print{.prose{break-inside:avoid}}
+
 </style>
 </head>
 <body>
@@ -232,7 +285,9 @@ html[lang=en] .interests{line-height:1.67;max-width:29em}
 <nav class="links">
 <a href="#about" aria-current="location"><span class="zh"><span class="wide">个人</span>简介</span><span class="en">About</span></a>
 <a href="#research"><span class="zh"><span class="wide">研究</span>论文</span><span class="en">Papers</span></a>
+<a href="#talks"><span class="zh"><span class="wide">邀请</span>报告</span><span class="en">Talks</span></a>
 <a href="#book"><span class="zh"><span class="wide">科普</span>书籍</span><span class="en">Book</span></a>
+<a href="#essays"><span class="zh">散文<span class="wide">随笔</span></span><span class="en">Essays</span></a>
 <a href="#teaching"><span class="zh"><span class="wide">课程</span>教学</span><span class="en">Teaching</span></a>
 <a href="#outreach"><span class="zh"><span class="wide">图解与</span>讲座</span><span class="en">Outreach</span></a>
 </nav>
@@ -251,8 +306,10 @@ html[lang=en] .interests{line-height:1.67;max-width:29em}
 <div class="position"><span class="zh">副教授 · 硕士生导师</span><span class="en">Associate Professor · Master’s Supervisor</span></div>
 <p class="statement zh">我研究复几何与几何分析。我关心的是，知道了各点的曲率，能在多大程度上确定复流形的整体结构？</p>
 <p class="statement en">I work in complex geometry and geometric analysis. How much can the curvature at each point tell us about the global geometry of a complex manifold?</p>
-<p class="interests zh">闲暇时，我喜欢打乒乓球、打桌球，也爱下象棋。我还喜欢写作，有时写几何，有时写生活里的小事。</p>
-<p class="interests en">In my spare time, I enjoy table tennis, pool and Chinese chess (xiangqi). I also like to write about geometry and the small moments of everyday life.</p>
+<div id="writing">
+<p class="interests zh">闲暇时，我喜欢打乒乓球、打桌球，也爱下象棋和写作。我的散文<a class="prose-title" href="https://mp.weixin.qq.com/s/fIit8-Igsy1ZFEVjStAyig" target="_blank" rel="noopener noreferrer">《也许昨日重现》</a>见微信公众号《潇湘原创之家》。</p>
+<p class="interests en">I enjoy table tennis, pool, Chinese chess (xiangqi) and writing. My essay <a class="prose-title" href="https://mp.weixin.qq.com/s/fIit8-Igsy1ZFEVjStAyig" target="_blank" rel="noopener noreferrer" lang="zh-CN">《也许昨日重现》</a> was published on the WeChat account <span lang="zh-CN">《潇湘原创之家》</span>.</p>
+</div>
 <div class="contact">
 <a href="mailto:kaitang001@zjnu.edu.cn">
 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><rect x="1.7" y="4.7" width="20.6" height="14.6" rx="2"/><path d="m3.2 6.4 8.8 6.7 8.8-6.7"/></svg>kaitang001@zjnu.edu.cn</a>
@@ -347,6 +404,66 @@ html[lang=en] .interests{line-height:1.67;max-width:29em}
 </div>
 </div>
 </section>
+<section id="talks" class="section">
+<div class="heading"><h2><span class="zh">邀请报告</span><span class="en">Invited Talks</span></h2></div>
+<div class="invited-list">
+<article class="invited-entry">
+<div class="event-date"><time datetime="2026-11-12">2026.11.12</time></div>
+<div><h3 lang="en">Hermitian manifolds with constant holomorphic sectional curvature or real bisectional curvature</h3>
+<p><span class="zh">浙江大学数学高等研究院 · 几何与拓扑讨论班</span><span class="en">Geometry and Topology Seminar (ZUMA-GT), Zhejiang University</span><span class="event-refs"><a href="https://zuma-talks.github.io/gt/index.html"><span class="zh">报告摘要</span><span class="en">Abstract</span></a></span></p></div>
+</article>
+<article class="invited-entry">
+<div class="event-date"><time datetime="2026-10-30">2026.10.30</time></div>
+<div><h3><span class="zh">漫谈几何：数学思想、经典问题与前沿探索</span><span class="en">A Conversation on Geometry, from Classical Questions to Current Research</span></h3>
+<p><span class="zh">中国科学技术大学 · 华罗庚讨论班</span><span class="en">Hua Luogeng Seminar, University of Science and Technology of China</span><span class="event-refs"><a href="https://math.ustc.edu.cn/2026/1016/c18822a756152/page.htm"><span class="zh">报告通知</span><span class="en">Announcement</span></a></span></p></div>
+</article>
+<article class="invited-entry">
+<div class="event-date"><time datetime="2025-12-29">2025.12.29</time></div>
+<div><h3 lang="en">On Hermitian manifolds with constant curvature</h3>
+<p><span class="zh">清华三亚国际数学论坛 · 复几何青年论坛</span><span class="en">Young Forum on Complex Geometry, Tsinghua Sanya International Mathematics Forum</span><span class="event-refs"><a href="https://tsimf.tsinghua.edu.cn/cn/info/1114/1841.htm"><span class="zh">报告摘要</span><span class="en">Abstract</span></a><a href="https://tsimf.tsinghua.edu.cn/cn/info/1114/1842.htm"><span class="zh">会议日程</span><span class="en">Program</span></a></span></p></div>
+</article>
+<article class="invited-entry">
+<div class="event-date"><time datetime="2025-11-07">2025.11.07</time></div>
+<div><h3 lang="en">On Hermitian manifolds with constant curvature</h3>
+<p><span class="zh">厦门大学</span><span class="en">Xiamen University</span><span class="event-refs"><a href="https://math.xmu.edu.cn/xsky/xsbg/208.htm"><span class="zh">学院日程</span><span class="en">Seminar calendar</span></a></span></p></div>
+</article>
+<article class="invited-entry">
+<div class="event-date"><time datetime="2025-07-21">2025.07.21</time></div>
+<div><h3><span class="zh">几何研讨会</span><span class="en">Workshop on Geometry</span></h3>
+<p><span class="zh">浙江师范大学</span><span class="en">Zhejiang Normal University</span></p></div>
+</article>
+<article class="invited-entry">
+<div class="event-date"><time datetime="2024-12-03">2024.12.03</time></div>
+<div><h3 lang="en">Quasi-positive curvature and vanishing theorems</h3>
+<p><span class="zh">重庆理工大学数学中心</span><span class="en">Center for Mathematics, Chongqing University of Technology</span></p></div>
+</article>
+<article class="invited-entry">
+<div class="event-date"><time datetime="2024-10-19">2024.10.19</time></div>
+<div><h3 lang="en">Quasi-positive curvature and vanishing theorems</h3>
+<p><span class="zh">江苏理工学院</span><span class="en">Jiangsu University of Technology</span></p></div>
+</article>
+<article class="invited-entry">
+<div class="event-date"><time datetime="2023-03-17">2023.03.17</time></div>
+<div><h3 lang="en">On almost nonpositive <i>k</i>-Ricci curvature</h3>
+<p><span class="zh">湖南大学</span><span class="en">Hunan University</span><span class="event-refs"><a href="https://math.hnu.edu.cn/info/1045/5992.htm"><span class="zh">报告通知</span><span class="en">Announcement</span></a></span></p></div>
+</article>
+<article class="invited-entry">
+<div class="event-date"><time datetime="2022-10-14">2022.10.14</time>–<time datetime="2022-10-16">16</time></div>
+<div><h3><span class="zh">复几何研讨会</span><span class="en">Workshop on Complex Geometry</span></h3>
+<p><span class="zh">重庆理工大学数学中心</span><span class="en">Center for Mathematics, Chongqing University of Technology</span></p></div>
+</article>
+<article class="invited-entry">
+<div class="event-date"><time datetime="2021-12-16">2021.12.16</time></div>
+<div><h3 lang="en">Holomorphic sectional curvature and Chern Ricci curvature</h3>
+<p><span class="zh">首都师范大学</span><span class="en">Capital Normal University</span></p></div>
+</article>
+<article class="invited-entry">
+<div class="event-date"><time datetime="2019-12-10">2019.12.10</time></div>
+<div><h3><span class="zh">杭州复几何与几何分析会议</span><span class="en">Hangzhou Conference on Complex Geometry and Geometric Analysis</span></h3>
+<p><span class="zh">浙江大学数学中心</span><span class="en">Center of Mathematical Sciences, Zhejiang University</span></p></div>
+</article>
+</div>
+</section>
 <section id="book" class="section">
 <div class="heading"><h2><span class="zh">几何科普书籍</span><span class="en">Geometry for Everyone</span></h2></div>
 <div class="book-body">
@@ -388,6 +505,18 @@ html[lang=en] .interests{line-height:1.67;max-width:29em}
 </details>
 </div>
 </section>
+<section id="essays" class="section">
+<div class="heading"><h2><span class="zh">散文随笔</span><span class="en">Essays</span></h2></div>
+<article class="prose">
+<time class="event-date" datetime="2026-12"><span class="zh">2026 年 12 月</span><span class="en">December 2026</span></time>
+<div>
+<h3><a href="https://mp.weixin.qq.com/s/fIit8-Igsy1ZFEVjStAyig" target="_blank" rel="noopener noreferrer"><span lang="zh-CN">《也许昨日重现》</span><span class="en gloss">Perhaps Yesterday Will Return</span></a></h3>
+<p class="zh">刊发于微信公众号《潇湘原创之家》</p>
+<p class="en">Published in Chinese on the WeChat account <span lang="zh-CN">《潇湘原创之家》</span>.</p>
+<a href="https://mp.weixin.qq.com/s/fIit8-Igsy1ZFEVjStAyig" class="read-essay" target="_blank" rel="noopener noreferrer"><span class="zh">阅读全文</span><span class="en">Read in Chinese</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 12.5l9-9M4.5 3.5h8v8" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
+</article>
+</section>
 <section id="teaching" class="section">
 <div class="heading"><h2><span class="zh">课程教学</span><span class="en">Teaching</span></h2></div>
 <div>
@@ -405,10 +534,21 @@ html[lang=en] .interests{line-height:1.67;max-width:29em}
 <p class="en">Why do parallel railway tracks meet in a photograph? The vanishing point introduces a central idea of projective geometry.</p>
 </article>
 <article class="topic">
-<svg viewBox="0 0 98 76" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.15"><g transform="translate(47 38)"><rect x="-24" y="-24" width="48" height="48" transform="rotate(15)" fill="#d0eeeb"/><rect x="-24" y="-24" width="48" height="48" transform="rotate(30)"/><rect x="-24" y="-24" width="48" height="48" transform="rotate(45)"/><rect x="-24" y="-24" width="48" height="48" transform="rotate(60)"/><rect x="-24" y="-24" width="48" height="48" transform="rotate(75)"/><rect x="-24" y="-24" width="48" height="48"/><circle r="2.5" fill="currentColor"/></g></svg>
-<h3><span class="zh">李群与李代数</span><span class="en">Lie Groups and Lie Algebras</span></h3>
-<p class="zh">绕不同的轴旋转，交换先后顺序会怎样？从三维旋转认识连续对称性和李括号。</p>
-<p class="en">What changes when two rotations about different axes are applied in reverse order? Rotations in space lead to continuous symmetry and the Lie bracket.</p>
+<svg viewBox="0 0 98 76" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#eaf7f6" d="M6 39Q29 -2 62 15L91 37Q66 29 36 64Z"/>
+<path d="M15 46Q38 7 72 22M26 55Q47 19 81 29M21 21L51 49M39 13L68 39"/>
+<path fill="#8ed5cf" fill-opacity=".6" d="M25 40Q36 18 60 20L74 32Q55 29 41 52Z"/>
+<path d="M32 46Q45 25 67 26M40 25L56 38"/>
+<circle cx="47" cy="32" r="2" fill="currentColor"/></svg>
+<h3><span class="zh">微分流形</span><span class="en">Differentiable Manifolds</span></h3>
+<p class="zh">两张地图画的是同一座城市，坐标却各不相同。在它们重叠的地方，怎样从一套坐标换到另一套？从这里认识坐标卡与光滑结构。</p>
+<p class="en">Two maps of the same city may use different coordinates. How do we pass from one system to the other where the maps overlap? This question leads to charts and smooth structures.</p>
+</article>
+<article class="topic">
+<svg viewBox="0 0 98 76" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.3" stroke-linejoin="round"><path fill="#d6f2ee" d="M76 69A62 62 0 0 0 14 7V60A9 9 0 0 1 23 69Z"/><path d="M23 69 A9 9 0 0 0 14 60"/><path d="M29 69 A15 15 0 0 0 14 54"/><path d="M38 69 A24 24 0 0 0 14 45"/><path d="M53 69 A39 39 0 0 0 14 30"/><path d="M76 69 A62 62 0 0 0 14 7"/><path d="M23.00 69.00L76.00 69.00"/><path d="M22.69 66.67L73.89 52.95"/><path d="M21.79 64.50L67.69 38.00"/><path d="M20.36 62.64L57.84 25.16"/><path d="M18.50 61.21L45.00 15.31"/><path d="M16.33 60.31L30.05 9.11"/><path d="M14.00 60.00L14.00 7.00"/></svg>
+<h3><span class="zh">复变函数</span><span class="en">Functions of a Complex Variable</span></h3>
+<p class="zh">复指数函数把一张方格网变成了同心圆和射线。格子的形状变了，交角为什么还是直角？</p>
+<p class="en">The complex exponential maps a rectangular grid to concentric circles and rays. The squares change shape. Why do their corners remain right angles?</p>
 </article>
 </div>
 <details class="resume">
@@ -435,11 +575,6 @@ html[lang=en] .interests{line-height:1.67;max-width:29em}
 <a href="#about" class="interactive"><span class="zh">回到首页试一试</span><span class="en">Explore the surface</span></a>
 </article>
 <article class="talk">
-<time datetime="2026-10-30">2026.10.30</time>
-<div><a href="https://math.ustc.edu.cn/2026/1016/c18822a756152/page.htm"><span class="zh">漫谈几何：数学思想、经典问题与前沿探索</span><span class="en">A Conversation on Geometry, from Classical Questions to Current Research</span></a>
-<p><span class="zh">中国科学技术大学 · 华罗庚讨论班</span><span class="en">Hua Luogeng Seminar, University of Science and Technology of China</span></p></div>
-</article>
-<article class="talk">
 <time datetime="2026-07-01">2026.07.01</time>
 <div><a href="https://jyxy.zisu.edu.cn/info/1055/8165.htm"><span class="zh">漫谈几何学</span><span class="en">A Conversation on Geometry</span></a>
 <p><span class="zh">浙江外国语学院 · 数学系小学期专题报告</span><span class="en">Department of Mathematics, Zhejiang International Studies University</span></p></div>
@@ -458,7 +593,8 @@ let current=-1;
 function track(){
   const nearEnd=window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-3;
   let at=0;
-  sections.forEach((s,i)=>{if(s.getBoundingClientRect().top<window.innerHeight*.36)at=i;});
+  const marker=document.querySelector("header").getBoundingClientRect().bottom+60;
+  sections.forEach((s,i)=>{if(s.getBoundingClientRect().top<=marker)at=i;});
   if(nearEnd)at=sections.length-1;
   if(at===current)return;
   current=at;
@@ -479,14 +615,25 @@ function language(){
   actionText();track();
 }
 $("lang").onclick=()=>{
+ track();
  const anchor=sections[current]||sections[0];
  const y=anchor.getBoundingClientRect().top;
  const next=english()?"zh-CN":"en";
+ document.documentElement.style.overflowAnchor="none";
  document.documentElement.lang=next;
  try{localStorage.setItem("kt-lang",next)}catch{}
  try{const u=new URL(location.href);u.searchParams.set("lang",next==="en"?"en":"zh");history.replaceState(null,"",u)}catch{}
- if(y<135)window.scrollBy({top:anchor.getBoundingClientRect().top-y,behavior:"instant"});
  language();refresh();
+ const restorePosition=()=>{
+   const dy=anchor.getBoundingClientRect().top-y;
+   if(Math.abs(dy)>.75)window.scrollBy({top:dy,behavior:"instant"});
+   track();
+ };
+ restorePosition();
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{
+   restorePosition();
+   document.documentElement.style.overflowAnchor="";
+ }));
 };
 /* 等距极小曲面族。u ∈ [-π,π], v ∈ [-b,b]，每一个曲面上的第一基本形式都是
    cosh²(v)(du²+dv²)。以同一条参数曲线 v=常数标出不变的弧长。
@@ -616,6 +763,16 @@ canvas.onkeydown=e=>{
 document.addEventListener("visibilitychange",()=>{if(document.hidden)pause()});
 window.addEventListener("resize",()=>{resize();refresh();track()});
 language();resize();refresh();
+const target=sections.find(el=>"#"+el.id===location.hash);
+if(target && target.id==="essays"){
+ const alignTarget=()=>requestAnimationFrame(()=>{
+   if("#"+target.id===location.hash){
+     target.scrollIntoView({behavior:"instant",block:"start"});
+     track();
+   }
+ });
+ window.addEventListener("load",()=>document.fonts.ready.then(alignTarget),{once:true});
+}
 })();
 </script>
 </body>
