@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="汤凯，浙江师范大学数学科学学院副教授。Kai Tang, Associate Professor of Mathematics, Zhejiang Normal University. Complex geometry and geometric analysis.">
+<title>汤凯 Kai Tang | 浙江师范大学数学科学学院</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23016571'/%3E%3Cg fill='none' stroke='white' stroke-width='1.5'%3E%3Cellipse cx='20' cy='20' rx='15' ry='7' transform='rotate(-45 20 20)'/%3E%3Cellipse cx='20' cy='20' rx='15' ry='7'/%3E%3Cellipse cx='20' cy='20' rx='15' ry='7' transform='rotate(45 20 20)'/%3E%3C/g%3E%3C/svg%3E">
+<script>
+try {
+ const pref=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kt-lang");
+ if(pref==="en")document.documentElement.lang="en";
+} catch {}
+document.documentElement.classList.add("js");
+</script>
+<style>
+:root{--ink:#112d3a;--soft:#425b67;--accent:#006b70;--line:#d7e5e6;--serif:Georgia,"Times New Roman","Songti SC",STSong,"Noto Serif CJK SC",SimSun,serif;--sans:"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;scroll-padding-top:84px}
+*{box-sizing:border-box}
+html[lang=zh-CN] .en,html[lang=en] .zh,html:not(.js) .interactive{display:none!important}
+body{margin:0;color:var(--ink);font-family:var(--sans);background:white;line-height:1.8;-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+a:hover,button:hover{color:var(--accent)}
+:focus-visible{outline:3px solid #138993;outline-offset:5px}
+::selection{background:#b4eadd;color:#123d44}
+h1,h2,h3,p,figure,ul{margin:0}
+p{color:var(--soft);text-wrap:pretty}
+.shell{width:min(86%,1140px);margin-inline:auto}
+.skip{position:fixed;top:4px;left:4px;z-index:8;background:white;padding:.3rem 1.5rem;transform:translateY(-160%)}
+.skip:focus{transform:none}
+header{position:sticky;top:0;background:rgba(255,255,255,.97);z-index:5;border-bottom:1px solid #d9e6e783}
+.bar,.brand,.links,.lang,.contact,.contact a,footer .shell,.experiments,.pub-links{display:flex;align-items:center}
+.bar{height:78px;justify-content:space-between;gap:2.7rem}
+.brand{gap:12px;font-family:var(--serif);font-size:1.49rem;letter-spacing:-.035em;white-space:nowrap;font-weight:600}
+.sigil{width:45px;height:45px;color:var(--accent)}
+.links{margin-left:auto;gap:clamp(1.4rem,3vw,2.75rem)}
+.links a{color:var(--soft);font-size:.98rem;position:relative;line-height:2.5}
+.links a[aria-current],.links a:hover{color:var(--accent)}
+.links a[aria-current]::after{content:"";position:absolute;height:2px;left:0;right:0;bottom:0;background:currentColor}
+.lang{gap:8px;border-left:1px solid var(--line);padding-left:1.7rem;line-height:1.6;font-size:.96rem}
+.icon{width:1.17rem;height:1.17rem;flex:none;vertical-align:middle;stroke:currentColor;stroke-width:1.65;fill:none;stroke-linejoin:round;stroke-linecap:round}
+#about{overflow:hidden;background:linear-gradient(105deg,#f8fbfb 19%,#edf7f7 100%);border-bottom:1px solid #d9e8e9}
+.hero{display:grid;grid-template-columns:47% 53%;align-items:center;min-height:clamp(495px,40vw,555px);position:relative;padding:38px 0 44px}
+.bio{position:relative;z-index:1;padding:12px 0 16px}
+h1{font:600 clamp(3.6rem,5.4vw,4.8rem)/1.25 var(--serif);letter-spacing:.055em;display:flex;align-items:baseline;gap:1.5rem}
+h1 i{font:italic 400 .57em/1.1 var(--serif);color:var(--accent);letter-spacing:-.025em}
+html[lang=en] h1{font-weight:500;letter-spacing:-.045em}
+html[lang=en] h1 i{font-style:normal;font-size:.48em;letter-spacing:.08em}
+.school{font-size:1.22rem;margin-top:1.32rem;font-weight:500;letter-spacing:.015em}
+.position{color:var(--soft);font-size:1.04rem;margin-top:.08rem}
+.statement{font-size:1.06rem;line-height:1.96;max-width:27em;margin:1.3rem 0 1.7rem;color:#344f5d}
+html[lang=en] .school{font:500 1.25rem/1.43 var(--sans);letter-spacing:0}
+html[lang=en] .position{margin-top:.45rem;line-height:1.55}
+html[lang=en] .statement{font-size:1.1rem;line-height:1.68}
+.contact{gap:1.75rem;flex-wrap:wrap;color:var(--accent)}
+.contact a{gap:9px;font-size:1rem;line-height:2.1}
+.contact a:hover,footer a:hover,.pub-links a:hover,.talk a:hover,.paper h3 a:hover,.essay a:hover{text-decoration:underline;text-underline-offset:.26em}
+.orcid{font:600 .72rem/1.13rem Arial,sans-serif;text-align:center;border:1.5px solid currentColor;border-radius:50%;height:1.3rem;width:1.3rem;letter-spacing:-.05em}
+.visual{position:relative;min-width:0;isolation:isolate;margin-right:-5%;margin-left:1%}
+.visual:before{content:"";position:absolute;inset:-15% -22%;z-index:-1;background-image:linear-gradient(#4588881c 1px,transparent 1px),linear-gradient(90deg,#4588881c 1px,transparent 1px);background-size:36px 36px;mask-image:radial-gradient(ellipse 59% 59% at 50% 49%,#000,transparent 97%)}
+.visual:after{content:"";position:absolute;inset:6% 0 12%;z-index:-2;background:radial-gradient(ellipse at 50% 57%,#9cd9d663,transparent 70%)}
+#model{width:100%;height:clamp(345px,30vw,414px);display:block;touch-action:pan-y;cursor:grab;outline-offset:-8px}
+#model:active{cursor:grabbing}
+.experiments{width:min(82%,395px);justify-content:center;margin:13px auto 0;gap:14px;font-size:.91rem;color:#32525b}
+#phase{margin:0;min-width:50px;flex:1;height:32px;cursor:ew-resize;accent-color:var(--accent);background:transparent;appearance:none}
+#phase::-webkit-slider-runnable-track{height:3px;background:linear-gradient(90deg,#067980 var(--phase,31%),#adcacc var(--phase,31%));border-radius:6px}
+#phase::-webkit-slider-thumb{appearance:none;width:15px;height:15px;border-radius:50%;margin-top:-6px;background:#00787d;box-shadow:0 0 0 4px #00787d22,0 0 0 1.5px #fff}
+#phase::-moz-range-track{height:3px;background:#96b8bc}
+#phase::-moz-range-thumb{width:14px;height:14px;border:2px solid white;background:#00787d;border-radius:50%}
+#play{border:1px solid #8cbabb;border-radius:50%;color:var(--accent);width:32px;height:32px;flex:none;display:grid;place-items:center}
+#play:hover{background:#daeded}
+#play svg{width:14px;height:14px;fill:currentColor}
+#play.playing .start,#play:not(.playing) .stop{display:none}
+#play .start{transform:translateX(1px)}
+.section{display:grid;grid-template-columns:25% 1fr;padding-block:4.25rem;border-bottom:1px solid var(--line)}
+.section:last-of-type{border-bottom:0}
+.section h2{font:600 clamp(1.7rem,2.15vw,2rem)/1.3 var(--serif);letter-spacing:.025em}
+html[lang=en] .section h2{letter-spacing:-.02em;font-weight:500}
+.heading{align-self:start;margin-right:15%}
+.heading:after{content:"";display:block;margin-top:1.3rem;background:var(--accent);width:38px;height:2px}
+.research-note{font-size:1.07rem;line-height:1.98;color:#294958;max-width:44em;margin:-.28rem 0 2rem}
+html[lang=en] .research-note{line-height:1.74}
+.paper{display:grid;grid-template-columns:64px 1fr auto;column-gap:18px;align-items:baseline;border-top:1px solid var(--line);padding:1.45rem 0}
+.year{font-family:var(--serif);font-size:1.16rem;color:var(--accent);font-variant-numeric:tabular-nums}
+h3{font:600 1.3rem/1.38 var(--serif);text-wrap:pretty}
+.paper h3{font-size:1.28rem;font-weight:500}
+.paper p{margin-top:.37rem;font-size:.94rem;line-height:1.7}
+.paper em{font-family:var(--serif);font-size:1.02rem}
+.pub-links{gap:1rem;color:var(--accent);font-size:.91rem;font-weight:500}
+.pub-links a{line-height:2}
+.paper:last-child,.topic:last-child,.talk:last-child{padding-bottom:0}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.topic svg{width:90px;height:66px;display:block;margin:0 0 1.35rem;color:var(--accent)}
+.topic p{margin:.76rem 0 0;font-size:1rem}
+.essay{padding:1.8rem 2rem;background:#eff7f7;border-left:3px solid #188b8c;margin-bottom:2.1rem}
+.essay p{margin-top:.85rem}
+.essay a,.talk a{color:var(--accent);font-size:.95rem}
+.essay a{display:inline-block;margin-top:.95rem;font-weight:500}
+.talk{display:grid;grid-template-columns:110px 1fr;gap:1rem;align-items:baseline;padding:1.05rem 0;border-top:1px solid var(--line)}
+.talk time{font:1.05rem var(--serif);color:var(--soft)}
+.talk p{font-size:.95rem}
+.talk a{font-size:1.07rem}
+.resume{border-top:1px solid var(--line);margin-top:2.8rem;padding-top:1.5rem}
+.resume summary{cursor:pointer;color:var(--accent);font-size:1.03rem;list-style:none;width:fit-content}
+.resume summary::-webkit-details-marker{display:none}
+.resume summary:after{content:"＋";margin-left:.6rem}
+.resume[open] summary:after{content:"−"}
+.resume dl{margin:1rem 0 0;display:grid;grid-template-columns:124px 1fr;row-gap:.45rem}
+.resume dt{color:var(--soft);font-variant-numeric:tabular-nums}
+.resume dd{margin:0}
+footer{background:#f1f7f7;border-top:1px solid #dde8e8;font-size:.93rem;color:var(--soft)}
+footer .shell{justify-content:space-between;gap:1rem;min-height:94px}
+footer a{color:var(--accent)}
+@media(max-width:1040px){
+  .shell{width:90%}.links{gap:1.5rem}.bar{gap:1.6rem}
+  .hero{grid-template-columns:49% 51%}.section{grid-template-columns:23% 1fr}
+  .paper{grid-template-columns:54px auto;gap:0 8px}.pub-links{grid-column:2;margin-top:.45rem}
+  .topics{gap:1.4rem}.experiments{width:92%}
+}
+@media(max-width:820px){
+  :root{scroll-padding-top:115px}.shell{width:89%}
+  .bar{height:auto;display:grid;grid-template-columns:1fr auto;gap:0;padding:10px 0 4px}
+  .links{grid-column:1/-1;grid-row:2;margin:4px 0 0;justify-content:space-between;gap:.6rem}
+  .links a{font-size:.94rem}.brand{font-size:1.3rem;gap:7px}.sigil{width:36px;height:36px}
+  .lang{padding-left:0;border-left:0}.hero{grid-template-columns:100%;padding:2.45rem 0 1.75rem;gap:3px}
+  .bio{padding:0}.statement{max-width:40em;margin:.95rem 0}
+  .school{margin-top:.82rem}.visual{margin:4px 0 0}.visual:before{inset:-4% -18% -14%}
+  #model{height:clamp(255px,63vw,385px)}.experiments{margin-top:5px}
+  .section{display:block;padding-block:2.65rem}.heading{margin:0 0 1.8rem}
+  .heading:after{margin-top:.8rem}.research-note{margin:0 0 1.65rem}
+  .resume{margin-top:2rem}.essay{padding:1.34rem 1.5rem}.topics{gap:1.5rem}
+  footer .shell{flex-wrap:wrap;padding-block:1.55rem;min-height:0}
+}
+@media(max-width:620px){
+  .links a{font-size:.89rem}html[lang=en] .links a{font-size:.875rem}
+  .school{font-size:1.13rem}.position,.statement,.research-note{font-size:1rem}
+  .contact{gap:.9rem}.contact a{font-size:.93rem;gap:6px}
+  .experiments{font-size:.875rem;gap:10px;width:100%}
+  .paper{display:block;padding:1.35rem 0}.year{font-size:1rem;display:block;margin-bottom:.45rem}
+  .paper h3{font-size:1.23rem}.pub-links{margin-top:.45rem}.talk{display:block}
+  .talk time{display:block;margin-bottom:.5rem}
+  .topics{display:block}.topic{display:grid;grid-template-columns:68px 1fr;gap:0 15px}
+  .topic+.topic{border-top:1px solid var(--line);margin-top:1.45rem;padding-top:1.45rem}
+  .topic svg{width:68px;height:55px;grid-row:span 2}
+  .topic p{margin:.4rem 0 0}.topic h3{font-size:1.2rem}
+  .resume dl{grid-template-columns:100px 1fr}.essay{padding:1.25rem}.essay h3{font-size:1.2rem}
+  h1{font-size:clamp(3rem,14.5vw,3.75rem);gap:1.1rem}
+}
+@media(max-width:365px){html[lang=en] .links{flex-wrap:wrap;justify-content:start;gap:0 1rem}.contact{gap:.25rem 1rem}.links a{font-size:.85rem}.brand{font-size:1.22rem}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{header,footer,.interactive{display:none!important}.hero,.section{display:block;min-height:0;padding-block:1.2rem}.heading{margin-bottom:1rem}.paper,.topic,.talk{break-inside:avoid}.shell{width:100%}}
+</style>
+</head>
+<body>
+<a class="skip" href="#about"><span class="zh">跳到正文</span><span class="en">Skip to content</span></a>
+<header>
+<div class="shell bar">
+<a class="brand" href="#about" aria-label="Kai Tang">
+<svg class="sigil" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+<g transform="rotate(-38 24 24)"><ellipse cx="24" cy="24" rx="22.4" ry="10.8"/><ellipse cx="24" cy="24" rx="22.4" ry="10.8" transform="rotate(24 24 24)"/><ellipse cx="24" cy="24" rx="22.4" ry="10.8" transform="rotate(48 24 24)"/><ellipse cx="24" cy="24" rx="22.4" ry="10.8" transform="rotate(72 24 24)"/></g>
+</svg>Kai Tang</a>
+<nav class="links">
+<a href="#about" aria-current="location"><span class="zh">个人简介</span><span class="en">About</span></a>
+<a href="#research"><span class="zh">研究论文</span><span class="en">Research</span></a>
+<a href="#teaching"><span class="zh">课程教学</span><span class="en">Teaching</span></a>
+<a href="#outreach"><span class="zh">数学科普</span><span class="en">Outreach</span></a>
+</nav>
+<button type="button" id="lang" class="lang interactive">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12H22"/></svg>
+<span class="zh" lang="en">English</span><span class="en" lang="zh-CN">中文</span></button>
+</div>
+</header>
+<main>
+<section id="about">
+<div class="shell hero">
+<div class="bio">
+<h1 class="zh">汤凯 <i lang="en">Kai Tang</i></h1>
+<h1 class="en">Kai Tang <i lang="zh-CN">汤凯</i></h1>
+<div class="school"><span class="zh">浙江师范大学数学科学学院</span><span class="en">School of Mathematical Sciences<br>Zhejiang Normal University</span></div>
+<div class="position"><span class="zh">副教授 · 硕士生导师</span><span class="en">Associate Professor · Master’s Supervisor</span></div>
+<p class="statement zh">我研究复几何与几何分析。我关心的是，知道了各点的曲率，能在多大程度上确定复流形的整体结构？</p>
+<p class="statement en">I work in complex geometry and geometric analysis. How much can the curvature at each point tell us about the global geometry of a complex manifold?</p>
+<div class="contact">
+<a href="mailto:kaitang001@zjnu.edu.cn">
+<svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><rect x="1.7" y="4.7" width="20.6" height="14.6" rx="2"/><path d="m3.2 6.4 8.8 6.7 8.8-6.7"/></svg>kaitang001@zjnu.edu.cn</a>
+<a href="https://orcid.org/0000-0001-7126-6920" rel="me"><span class="orcid" aria-hidden="true">iD</span>ORCID</a>
+</div>
+</div>
+<figure class="visual interactive">
+<canvas id="model" width="1100" height="770" tabindex="0" role="img" aria-describedby="model-desc"></canvas>
+<figcaption class="experiments">
+<button id="play" type="button"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="start" d="M3 1.7 14 8 3 14.3Z"/><path class="stop" d="M3 2h3.5v12H3zM9.5 2H13v12H9.5z"/></svg></button>
+<button type="button" id="hel"><span class="zh">螺旋面</span><span class="en">Helicoid</span></button>
+<input type="range" min="0" max="1000" value="310" id="phase">
+<button type="button" id="cat"><span class="zh">悬链面</span><span class="en">Catenoid</span></button>
+</figcaption>
+</figure>
+</div>
+</section>
+<div class="shell">
+<section id="research" class="section">
+<div class="heading"><h2><span class="zh">研究论文</span><span class="en">Research</span></h2></div>
+<div>
+<p class="research-note zh">我的研究主要围绕 Hermitian 与 Kähler 流形上的曲率问题展开，涉及常值曲率与度量刚性、正曲率与射影性，以及负曲率与典范线丛的正性。以下是部分代表作。</p>
+<p class="research-note en">I study curvature on Hermitian and Kähler manifolds. My work focuses on rigidity under constant curvature, projectivity under positive curvature, and positivity of the canonical bundle under negative curvature. Selected papers appear below.</p>
+<div class="papers" lang="en">
+<!-- 论文条目：题目链接指向期刊，arXiv 链接指向预印本。 -->
+<article class="paper">
+<time class="year">2026</time>
+<div><h3><a href="https://doi.org/10.2140/pjm.2026.344.201">On mixed curvature for Hermitian manifolds</a></h3>
+<p>Kai Tang<br><em>Pacific Journal of Mathematics</em> <strong>344</strong>, 201–218</p></div>
+<div class="pub-links"><a href="https://doi.org/10.2140/pjm.2026.344.201" aria-label="DOI 10.2140/pjm.2026.344.201">DOI</a><a href="https://arxiv.org/abs/2501.03749" aria-label="arXiv 2501.03749">arXiv</a></div>
+</article>
+<article class="paper">
+<time class="year">2026</time>
+<div><h3><a href="https://doi.org/10.1112/blms.70294">Quasi-positive mixed curvature, vanishing theorems, and rational connectedness</a></h3>
+<p>Kai Tang<br><em>Bulletin of the London Mathematical Society</em> <strong>58</strong>, e70294</p></div>
+<div class="pub-links"><a href="https://doi.org/10.1112/blms.70294" aria-label="DOI 10.1112/blms.70294">DOI</a><a href="https://arxiv.org/abs/2405.03895" aria-label="arXiv 2405.03895">arXiv</a></div>
+</article>
+<article class="paper">
+<time class="year">2025</time>
+<div><h3><a href="https://doi.org/10.1007/s00209-024-03651-0">On Hermitian manifolds with vanishing curvature</a></h3>
+<p>Kyle Broder &amp; Kai Tang<br><em>Mathematische Zeitschrift</em> <strong>309</strong>, Art. 12</p></div>
+<div class="pub-links"><a href="https://doi.org/10.1007/s00209-024-03651-0" aria-label="DOI 10.1007/s00209-024-03651-0">DOI</a><a href="https://arxiv.org/abs/2201.03666" aria-label="arXiv 2201.03666">arXiv</a></div>
+</article>
+<article class="paper">
+<time class="year">2024</time>
+<div><h3><a href="https://doi.org/10.1007/s12220-024-01619-4">(ε, δ)–Quasi-Negative Curvature and Positivity of the Canonical Bundle</a></h3>
+<p>Kyle Broder &amp; Kai Tang<br><em>The Journal of Geometric Analysis</em> <strong>34</strong>, Art. 180</p></div>
+<div class="pub-links"><a href="https://doi.org/10.1007/s12220-024-01619-4" aria-label="DOI 10.1007/s12220-024-01619-4">DOI</a><a href="https://arxiv.org/abs/2305.01881" aria-label="arXiv 2305.01881">arXiv</a></div>
+</article>
+<article class="paper">
+<time class="year">2022</time>
+<div><h3><a href="https://doi.org/10.1007/s12220-022-01055-2">On Almost Nonpositive <i>k</i>-Ricci Curvature</a></h3>
+<p>Kai Tang<br><em>The Journal of Geometric Analysis</em> <strong>32</strong>, Art. 306</p></div>
+<div class="pub-links"><a href="https://doi.org/10.1007/s12220-022-01055-2" aria-label="DOI 10.1007/s12220-022-01055-2">DOI</a><a href="https://arxiv.org/abs/2108.10237" aria-label="arXiv 2108.10237">arXiv</a></div>
+</article>
+</div>
+</div>
+</section>
+<section id="teaching" class="section">
+<div class="heading"><h2><span class="zh">课程教学</span><span class="en">Teaching</span></h2></div>
+<div>
+<div class="topics">
+<article class="topic">
+<svg viewBox="0 0 98 76" aria-hidden="true" stroke="currentColor" stroke-linecap="round" fill="none" stroke-width="1.3"><circle cx="44" cy="38" r="32" fill="#edf8f7"/><ellipse cx="44" cy="38" rx="32" ry="10" stroke-dasharray="3 3"/><path d="M12 38a32 10 0 0 0 64 0M44 6Q18 38 44 70M44 6Q70 38 44 70" /><path d="M12 38Q20 6 44 6L64 32Q27 49 12 38Z" fill="#81c6c6" opacity=".65"/><path d="M44 6Q48 23 64 32Q42 51 12 38" stroke-width="2.1"/></svg>
+<h3><span class="zh">微分几何</span><span class="en">Differential Geometry</span></h3>
+<p class="zh">沿着地球表面走一条尽可能直的路，会走出怎样的曲线？从测地线理解曲面的内在几何。</p>
+<p class="en">What does it mean to walk straight on a sphere? Geodesics offer a starting point for exploring the intrinsic geometry of surfaces.</p>
+</article>
+<article class="topic">
+<svg viewBox="0 0 98 76" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.35" stroke-linejoin="round"><path d="M8 69 49 9 90 69M31 69 49 9 67 69" stroke-dasharray="3 3"/><path d="M16 57H82L60 25H38Z" fill="#d8f2ef"/><path d="M16 57 49 9 82 57M35 57 49 9 63 57M25 44H73M32 34H66M10 65H88"/><circle cx="49" cy="9" r="3" fill="currentColor"/></svg>
+<h3><span class="zh">高等几何</span><span class="en">Advanced Geometry</span></h3>
+<p class="zh">照片里，两条平行的铁轨为什么会在远处相交？透视图中的消失点引出了射影几何。</p>
+<p class="en">Why do parallel railway tracks meet in a photograph? The vanishing point introduces a central idea of projective geometry.</p>
+</article>
+<article class="topic">
+<svg viewBox="0 0 98 76" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.15"><g transform="translate(47 38)"><rect x="-24" y="-24" width="48" height="48" transform="rotate(15)" fill="#d0eeeb"/><rect x="-24" y="-24" width="48" height="48" transform="rotate(30)"/><rect x="-24" y="-24" width="48" height="48" transform="rotate(45)"/><rect x="-24" y="-24" width="48" height="48" transform="rotate(60)"/><rect x="-24" y="-24" width="48" height="48" transform="rotate(75)"/><rect x="-24" y="-24" width="48" height="48"/><circle r="2.5" fill="currentColor"/></g></svg>
+<h3><span class="zh">李群与李代数</span><span class="en">Lie Groups and Lie Algebras</span></h3>
+<p class="zh">绕不同的轴旋转，交换先后顺序会怎样？从三维旋转认识连续对称性和李括号。</p>
+<p class="en">What changes when two rotations about different axes are applied in reverse order? Rotations in space lead to continuous symmetry and the Lie bracket.</p>
+</article>
+</div>
+<details class="resume">
+<summary><span class="zh">教育与访学经历</span><span class="en">Education and academic visits</span></summary>
+<dl>
+<dt>2019</dt><dd><span class="zh">浙江大学，博士</span><span class="en">PhD, Zhejiang University</span></dd>
+<dt>2017–2018</dt><dd><span class="zh">美国俄亥俄州立大学，访问学者</span><span class="en">Visiting Scholar, The Ohio State University</span></dd>
+<dt>2012</dt><dd><span class="zh">北京师范大学，本科</span><span class="en">Bachelor’s degree, Beijing Normal University</span></dd>
+</dl>
+</details>
+</div>
+</section>
+<section id="outreach" class="section">
+<div class="heading"><h2><span class="zh">数学科普</span><span class="en">Outreach</span></h2></div>
+<div>
+<article class="essay">
+<h3><span class="zh">螺旋面变成悬链面，什么没有变？</span><span class="en">What stays the same as a helicoid becomes a catenoid?</span></h3>
+<div id="model-desc">
+<p class="zh">想象在螺旋坡道上画一条红线。现在让坡面慢慢展开、弯曲，直到它变成两只圆环之间收腰的肥皂膜。红线的形状变了，拿一根细线沿着它量一量，长度却和原来一样。</p>
+<p class="en">Imagine drawing a red line on a spiral ramp. Now bend the ramp until it takes the shape of a soap film stretched between two rings. The line changes shape, yet a thread laid along it measures exactly the same length.</p>
+<p class="zh">首页演示的是一族极小曲面的局部等距变形。曲面上每条随之变形的曲线都保持长度，两条曲线相交的角度也保持不变。拖动滑块可以观察形变，左右拖动曲面可以换个角度看。图像会自动缩放，红线的长度要沿着曲面来量。</p>
+<p class="en">The interactive model shows a local isometry through a family of minimal surfaces. Every curve carried along by the deformation keeps its length, and intersecting curves keep their angles. Move the slider to bend the surface, or drag it sideways to change your viewpoint. The view automatically zooms to fit, so measure the line on the surface itself.</p>
+</div>
+<a href="#about" class="interactive"><span class="zh">回到首页试一试</span><span class="en">Explore the surface</span></a>
+</article>
+<article class="talk">
+<time datetime="2026-10-30">2026.10.30</time>
+<div><a href="https://math.ustc.edu.cn/2026/1016/c18822a756152/page.htm"><span class="zh">漫谈几何：数学思想、经典问题与前沿探索</span><span class="en">A Conversation on Geometry, from Classical Questions to Current Research</span></a>
+<p><span class="zh">中国科学技术大学 · 华罗庚讨论班</span><span class="en">Hua Luogeng Seminar, University of Science and Technology of China</span></p></div>
+</article>
+<article class="talk">
+<time datetime="2026-07-01">2026.07.01</time>
+<div><a href="https://jyxy.zisu.edu.cn/info/1055/8165.htm"><span class="zh">漫谈几何学</span><span class="en">A Conversation on Geometry</span></a>
+<p><span class="zh">浙江外国语学院 · 数学系小学期专题报告</span><span class="en">Department of Mathematics, Zhejiang International Studies University</span></p></div>
+</article>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="shell"><span>© <span class="zh">汤凯 · 浙江师范大学</span><span class="en">Kai Tang · Zhejiang Normal University</span></span><a href="#about"><span class="zh">返回顶部</span><span class="en">Back to top</span></a></div></footer>
+<script>
+(() => {
+"use strict";
+const $=id=>document.getElementById(id), canvas=$("model"), slider=$("phase"), play=$("play");
+const nav=[...document.querySelectorAll(".links a")], sections=nav.map(a=>document.querySelector(a.hash));
+let current=-1;
+function track(){
+  const nearEnd=window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-3;
+  let at=0;
+  sections.forEach((s,i)=>{if(s.getBoundingClientRect().top<window.innerHeight*.36)at=i;});
+  if(nearEnd)at=sections.length-1;
+  if(at===current)return;
+  current=at;
+  nav.forEach((a,i)=>i===at?a.setAttribute("aria-current","location"):a.removeAttribute("aria-current"));
+}
+window.addEventListener('scroll',track,{passive:true});
+const english=()=>document.documentElement.lang==="en";
+let running=false;
+function actionText(){
+  let t=english()?(running?"Pause deformation":"Play deformation"):(running?"暂停形变":"播放形变");
+  play.title=t;play.setAttribute("aria-label",t);play.classList.toggle("playing",running);
+}
+function language(){
+  document.title=english()?"Kai Tang | Zhejiang Normal University":"汤凯 Kai Tang | 浙江师范大学数学科学学院";
+  canvas.title=english()?"Drag horizontally or use the left and right keys to rotate":"左右拖动或使用左右方向键旋转";
+  canvas.setAttribute("aria-label",(english()?"Minimal surface. ":"极小曲面。")+canvas.title);
+  slider.setAttribute("aria-label",english()?"Deform the helicoid into a catenoid":"从螺旋面到悬链面的形变");
+  actionText();track();
+}
+$("lang").onclick=()=>{
+ const anchor=sections[current]||sections[0];
+ const y=anchor.getBoundingClientRect().top;
+ const next=english()?"zh-CN":"en";
+ document.documentElement.lang=next;
+ try{localStorage.setItem("kt-lang",next)}catch{}
+ try{const u=new URL(location.href);u.searchParams.set("lang",next==="en"?"en":"zh");history.replaceState(null,"",u)}catch{}
+ if(y<135)window.scrollBy({top:anchor.getBoundingClientRect().top-y,behavior:"instant"});
+ language();refresh();
+};
+/* 等距极小曲面族。u ∈ [-π,π], v ∈ [-b,b]，每一个曲面上的第一基本形式都是
+   cosh²(v)(du²+dv²)。以同一条参数曲线 v=常数标出不变的弧长。
+   Formulas: https://www.math.uci.edu/~vmm/Surface/helicoid-catenoid/helicoid-catenoid.html */
+const ctx=canvas.getContext("2d");
+const {sin,cos,PI,sinh,cosh,abs,max,min,floor,ceil}=Math;
+const nu=144,nv=96,b=2.12, stride=nv+1;
+const domain=[];
+for(let i=0;i<=nu;i++){
+  const u=(2*i/nu-1)*PI;
+  for(let j=0;j<=nv;j++){
+    const v=b*(2*j/nv-1);
+    domain.push({u,v,cu:cos(u),su:sin(u),ch:cosh(v),sh:sinh(v),s:i/4,t:j/4});
+  }
+}
+let rot=-.36,ratio=1,W,H,frame,zbuf,queued=0;
+const points=domain.map(()=>({}));
+function resize(){
+ const r=canvas.getBoundingClientRect();
+ if(!r.width||!r.height)return;
+ ratio=min(2.5,max(1.75,devicePixelRatio||1),1250/r.width);
+ W=canvas.width=Math.round(r.width*ratio);H=canvas.height=Math.round(r.height*ratio);
+ frame=ctx.createImageData(W,H);zbuf=new Float32Array(W*H);
+}
+function render(){
+ if(!W)return;
+ const a=slider.valueAsNumber/1000*PI*.5,ca=cos(a),sa=sin(a);
+ const cr=cos(rot),sr=sin(rot),elev=.46,ce=cos(elev),se=sin(elev);
+ const roll=-.37,ct=cos(roll),st=sin(roll);
+ let xmin=1e5,xmax=-1e5,ymin=1e5,ymax=-1e5;
+ for(let k=0;k<domain.length;k++){
+   const {cu,su,sh,ch,u,v,s,t}=domain[k],p=points[k];
+   const c=cu*cr-su*sr,d=su*cr+cu*sr;
+   const X=ca*d*sh+sa*c*ch,Y=-ca*c*sh+sa*d*ch,Z=ca*u+sa*v;
+   const sy=-se*Y-ce*Z;
+   p.x=ct*X-st*sy;p.y=st*X+ct*sy;p.z=-ce*Y+se*Z;
+   p.s=s;p.t=t;
+   xmin=min(xmin,p.x);xmax=max(xmax,p.x);ymin=min(ymin,p.y);ymax=max(ymax,p.y);
+   const nx=c/ch,ny=d/ch,nz=-sh/ch,depth=-ce*ny+se*nz;
+   const orient=depth>0?1:-1;
+   const light=orient*(-.4*nx-.38*ny+.83*nz);
+   const g=max(0,min(1,.5+.34*light+.118*p.z/4+.12*abs(depth)+.14*(t/24-.5)));
+   const glint=47*Math.pow(max(0,orient*(-.22*nx-.732*ny+.644*nz)),9);
+   p.r=6+163*g*g*g+glint;
+   p.g=46+171*g+glint*.8;
+   p.b=69+145*g+glint*.77+10*(1-t/24);
+ }
+ const scale=min((W-10*ratio)/(xmax-xmin),(H-10*ratio)/(ymax-ymin));
+ const dx=(W-(xmin+xmax)*scale)*.5,dy=(H-(ymin+ymax)*scale)*.5;
+ for(const p of points){p.x=p.x*scale+dx;p.y=p.y*scale+dy}
+ const data=frame.data;data.fill(0);zbuf.fill(-1e5);
+ // Depth testing distinguishes different sheets, even at a self-intersection.
+ function face(A,B,C){
+   const x1=B.x-A.x,y1=B.y-A.y,x2=C.x-A.x,y2=C.y-A.y,det=x1*y2-y1*x2;
+   if(abs(det)<.001)return;
+   const l=max(0,ceil(min(A.x,B.x,C.x))),r=min(W-1,floor(max(A.x,B.x,C.x)));
+   const t0=max(0,ceil(min(A.y,B.y,C.y))),bot=min(H-1,floor(max(A.y,B.y,C.y)));
+   const bx=y2/det,by=-x2/det,cx=-y1/det,cy=x1/det;
+   const ds=B.s-A.s,dt=B.t-A.t,es=C.s-A.s,et=C.t-A.t;
+   const sw=1/max(.00001,Math.hypot(bx*ds+cx*es,by*ds+cy*es)),
+         tw=1/max(.00001,Math.hypot(bx*dt+cx*et,by*dt+cy*et));
+   for(let y=t0;y<=bot;y++){
+     let m=bx*(l-A.x)+by*(y-A.y),n=cx*(l-A.x)+cy*(y-A.y);
+     for(let x=l;x<=r;x++,m+=bx,n+=cx){
+       const h=1-m-n;
+       if(m<-.00001||n<-.00001||h<-.00001)continue;
+       const z=h*A.z+m*B.z+n*C.z,idx=y*W+x;
+       if(zbuf[idx]>z)continue;
+       zbuf[idx]=z;
+       const s=A.s+m*ds+n*es,t=A.t+m*dt+n*et;
+       const lines=min(abs(s-Math.round(s))*sw,abs(t-Math.round(t))*tw);
+       const edge=min(min(s,36-s)*sw,min(t,24-t)*tw);
+       const ink=max(.37*min(1,max(0,ratio*.32+.5-lines)),.73*min(1,max(0,ratio*.84+.5-edge)));
+       const red=min(1,max(0,ratio*1.14+.5-abs(t-20)*tw));
+       const tone=(1-ink)*(1-red),k=idx*4;
+       data[k]=(h*A.r+m*B.r+n*C.r)*tone+red*238;
+       data[k+1]=(h*A.g+m*B.g+n*C.g)*tone+ink*26*(1-red)+red*94;
+       data[k+2]=(h*A.b+m*B.b+n*C.b)*tone+ink*47*(1-red)+red*62;
+       data[k+3]=255;
+     }
+   }
+ }
+ for(let i=0;i<nu;i++)for(let j=0;j<nv;j++){
+   const k=i*stride+j;
+   face(points[k],points[k+stride],points[k+1]);
+   face(points[k+1],points[k+stride],points[k+stride+1]);
+ }
+ ctx.putImageData(frame,0,0);
+}
+function refresh(){
+ slider.style.setProperty("--phase",slider.valueAsNumber/10+"%");
+ slider.setAttribute("aria-valuetext",Math.round(slider.valueAsNumber/10)+"%");
+ if(!queued)queued=requestAnimationFrame(()=>{queued=0;render()});
+}
+let anim=0,origin=0,base=0,direction=1;
+function pause(){running=false;cancelAnimationFrame(anim);actionText()}
+function tick(time){
+ if(!running)return;
+ const t=min(1000,max(0,base+direction*(time-origin)/6));
+ slider.value=String(t);refresh();
+ if((t===1000&&direction===1)||(t===0&&direction===-1)){direction=-direction;pause()}
+ else anim=requestAnimationFrame(tick);
+}
+play.onclick=()=>{
+ if(running){pause();return}
+ base=slider.valueAsNumber;if(base>=1000)direction=-1;if(base<=0)direction=1;
+ origin=performance.now();running=true;actionText();anim=requestAnimationFrame(tick);
+};
+function change(n){pause();slider.value=String(n);direction=n<1000?1:-1;refresh()}
+slider.oninput=()=>change(slider.valueAsNumber);
+$("hel").onclick=()=>change(0);
+$("cat").onclick=()=>change(1000);
+let drag=null;
+canvas.onpointerdown=e=>{
+ if(!e.isPrimary)return;
+ canvas.setPointerCapture(e.pointerId);drag={x:e.clientX,angle:rot};
+};
+canvas.onpointermove=e=>{
+ if(drag&&e.isPrimary){rot=drag.angle+(e.clientX-drag.x)*.014;refresh()}
+};
+canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=()=>{drag=null};
+canvas.onkeydown=e=>{
+ if(e.key==="ArrowLeft"||e.key==="ArrowRight"){
+   e.preventDefault();rot+=(e.key==="ArrowLeft"?-.13:.13);refresh();
+ }
+};
+document.addEventListener("visibilitychange",()=>{if(document.hidden)pause()});
+window.addEventListener("resize",()=>{resize();refresh();track()});
+language();resize();refresh();
+})();
+</script>
+</body>
+</html>
